@@ -17,3 +17,6 @@ for k in classes:
  tp=cm[k,k]; pred=sum(n for (a,b),n in cm.items() if b==k); actual=sum(n for (a,b),n in cm.items() if a==k)
  print(k,'correct',tp,'actual',actual,'predicted',pred,'precision',tp/pred if pred else 0,'recall',tp/actual if actual else 0)
 print('Accuracy',sum(n for (a,b),n in cm.items() if a==b), '/',len(rows));print('Amount check mismatches',len(bad_amounts));print('Confusion',dict(cm))
+
+assert not bad_amounts, bad_amounts
+assert all(a == b for a,b in cm), cm

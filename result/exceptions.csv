@@ -1,41 +1,41 @@
-provider_ref,currency,ledger_id,created_date,settlement_due,provider_status,ledger_pence,provider_pence,upstream_check,received_pence,bank_count,last_booking_date,source_bank_row_id,outstanding_pence,classification,settled_late
-P00337,GBP,L00337,2026-11-24,2026-11-26,pending,167964,167964,agree,0,0,,,167964,overdue_missing,0
-P00723,GBP,L00723,2026-11-25,2026-11-27,settled,159208,159208,agree,318416,2,2026-11-27,,-159208,possible_duplicate_or_overpayment,0
-P00208,GBP,L00208,2026-11-30,2026-12-02,pending,154331,154331,agree,0,0,,,154331,overdue_missing,0
-P00433,GBP,L00433,2026-11-30,2026-12-02,settled,153923,153923,agree,307846,2,2026-12-02,,-153923,possible_duplicate_or_overpayment,0
-P00945,GBP,L00945,2026-11-27,2026-11-29,pending,147519,147519,agree,0,0,,,147519,overdue_missing,0
-P00897,GBP,L00897,2026-11-29,2026-12-01,settled,143553,143553,agree,287106,2,2026-12-02,,-143553,possible_duplicate_or_overpayment,0
-P00083,GBP,L00083,2026-11-27,2026-11-29,pending,141399,141399,agree,0,0,,,141399,overdue_missing,0
-P00924,GBP,L00924,2026-12-05,2026-12-07,pending,135236,135236,agree,0,0,,,135236,overdue_missing,0
-P00793,GBP,L00793,2026-12-03,2026-12-05,pending,127966,127966,agree,0,0,,,127966,overdue_missing,0
-P00815,GBP,L00815,2026-11-28,2026-11-30,pending,100069,100069,agree,0,0,,,100069,overdue_missing,0
-P00152,GBP,L00152,2026-11-29,2026-12-01,pending,95369,95369,agree,0,0,,,95369,overdue_missing,0
-P00500,GBP,L00500,2026-12-04,2026-12-06,settled,92157,92157,agree,184314,2,2026-12-07,,-92157,possible_duplicate_or_overpayment,0
-P00938,GBP,L00938,2026-11-30,2026-12-02,settled,80574,80574,agree,161148,2,2026-12-03,,-80574,possible_duplicate_or_overpayment,0
-P00390,GBP,L00390,2026-12-06,2026-12-08,pending,79446,79446,agree,0,0,,,79446,overdue_missing,0
-P00283,GBP,L00283,2026-11-25,2026-11-27,settled,74031,74031,agree,148062,2,2026-11-28,,-74031,possible_duplicate_or_overpayment,0
-P00494,GBP,L00494,2026-11-26,2026-11-28,settled,60170,60170,agree,120340,2,2026-11-28,,-60170,possible_duplicate_or_overpayment,0
-X00001,GBP,,,,,,,,46482,1,2026-12-08,,,unmatched_bank_credit,0
-P00713,GBP,L00713,2026-12-04,2026-12-06,settled,40586,40586,agree,81172,2,2026-12-06,,-40586,possible_duplicate_or_overpayment,0
-X00004,GBP,,,,,,,,32383,1,2026-12-08,,,unmatched_bank_credit,0
-P00412,GBP,L00412,2026-12-04,2026-12-06,pending,32007,32007,agree,0,0,,,32007,overdue_missing,0
-X00002,GBP,,,,,,,,30322,1,2026-12-08,,,unmatched_bank_credit,0
-P00648,GBP,L00648,2026-11-25,2026-11-27,pending,21976,21976,agree,0,0,,,21976,overdue_missing,0
-P00168,GBP,L00168,2026-11-27,2026-11-29,settled,19845,19845,agree,39690,2,2026-11-30,,-19845,possible_duplicate_or_overpayment,0
-X00003,GBP,,,,,,,,18296,1,2026-12-09,,,unmatched_bank_credit,0
-X00006,GBP,,,,,,,,17244,1,2026-12-09,,,unmatched_bank_credit,0
-P00413,GBP,L00413,2026-11-29,2026-12-01,pending,15627,15627,agree,0,0,,,15627,overdue_missing,0
-P00503,GBP,L00503,2026-11-29,2026-12-01,settled,4742,4742,agree,9484,2,2026-12-01,,-4742,possible_duplicate_or_overpayment,0
-P00015,GBP,L00015,2026-12-05,2026-12-07,settled,71900,71900,agree,69024,1,2026-12-07,,2876,underpaid,0
-X00005,GBP,,,,,,,,2635,1,2026-12-10,,,unmatched_bank_credit,0
-P00626,GBP,L00626,2026-12-04,2026-12-06,settled,17605,17605,agree,20200,1,2026-12-06,,-2595,overpaid,0
-P00418,GBP,L00418,2026-12-02,2026-12-04,settled,46755,46755,agree,49342,1,2026-12-04,,-2587,overpaid,0
-P00483,GBP,L00483,2026-11-29,2026-12-01,settled,131944,131944,agree,129599,1,2026-12-01,,2345,underpaid,0
-P00925,GBP,L00925,2026-12-02,2026-12-04,settled,63676,63676,agree,61582,1,2026-12-05,,2094,underpaid,0
-P00602,GBP,L00602,2026-11-30,2026-12-02,settled,142662,142662,agree,140576,1,2026-12-03,,2086,underpaid,0
-P00937,GBP,L00937,2026-11-24,2026-11-26,settled,49694,49694,agree,51753,1,2026-11-26,,-2059,overpaid,0
-P00296,GBP,L00296,2026-11-27,2026-11-29,settled,169221,169221,agree,170952,1,2026-11-30,,-1731,overpaid,0
-P00902,GBP,L00902,2026-11-27,2026-11-29,settled,73900,73900,agree,75257,1,2026-11-30,,-1357,overpaid,0
-P00781,GBP,L00781,2026-12-01,2026-12-03,settled,99847,99847,agree,100608,1,2026-12-04,,-761,overpaid,0
-P00486,GBP,L00486,2026-11-26,2026-11-28,settled,21073,21073,agree,20474,1,2026-11-28,,599,underpaid,0
-P00653,GBP,L00653,2026-11-29,2026-12-01,settled,58749,58749,agree,59149,1,2026-12-02,,-400,overpaid,0
+provider_ref,currency,ledger_id,created_date,settlement_due,provider_status,ledger_pence,provider_pence,upstream_check,received_pence,bank_count,last_booking_date,source_bank_row_id,outstanding_pence,classification,settled_late,next_action
+P00337,GBP,L00337,2026-11-24,2026-11-26,pending,167964,167964,agree,0,0,,,167964,overdue_missing,0,Check the provider payout report and bank trace; escalate if not found.
+P00723,GBP,L00723,2026-11-25,2026-11-27,settled,159208,159208,agree,318416,2,2026-11-27,,-159208,possible_duplicate_or_overpayment,0,Compare individual bank entries and provider references; verify before refund.
+P00208,GBP,L00208,2026-11-30,2026-12-02,pending,154331,154331,agree,0,0,,,154331,overdue_missing,0,Check the provider payout report and bank trace; escalate if not found.
+P00433,GBP,L00433,2026-11-30,2026-12-02,settled,153923,153923,agree,307846,2,2026-12-02,,-153923,possible_duplicate_or_overpayment,0,Compare individual bank entries and provider references; verify before refund.
+P00945,GBP,L00945,2026-11-27,2026-11-29,pending,147519,147519,agree,0,0,,,147519,overdue_missing,0,Check the provider payout report and bank trace; escalate if not found.
+P00897,GBP,L00897,2026-11-29,2026-12-01,settled,143553,143553,agree,287106,2,2026-12-02,,-143553,possible_duplicate_or_overpayment,0,Compare individual bank entries and provider references; verify before refund.
+P00083,GBP,L00083,2026-11-27,2026-11-29,pending,141399,141399,agree,0,0,,,141399,overdue_missing,0,Check the provider payout report and bank trace; escalate if not found.
+P00924,GBP,L00924,2026-12-05,2026-12-07,pending,135236,135236,agree,0,0,,,135236,overdue_missing,0,Check the provider payout report and bank trace; escalate if not found.
+P00793,GBP,L00793,2026-12-03,2026-12-05,pending,127966,127966,agree,0,0,,,127966,overdue_missing,0,Check the provider payout report and bank trace; escalate if not found.
+P00815,GBP,L00815,2026-11-28,2026-11-30,pending,100069,100069,agree,0,0,,,100069,overdue_missing,0,Check the provider payout report and bank trace; escalate if not found.
+P00152,GBP,L00152,2026-11-29,2026-12-01,pending,95369,95369,agree,0,0,,,95369,overdue_missing,0,Check the provider payout report and bank trace; escalate if not found.
+P00500,GBP,L00500,2026-12-04,2026-12-06,settled,92157,92157,agree,184314,2,2026-12-07,,-92157,possible_duplicate_or_overpayment,0,Compare individual bank entries and provider references; verify before refund.
+P00938,GBP,L00938,2026-11-30,2026-12-02,settled,80574,80574,agree,161148,2,2026-12-03,,-80574,possible_duplicate_or_overpayment,0,Compare individual bank entries and provider references; verify before refund.
+P00390,GBP,L00390,2026-12-06,2026-12-08,pending,79446,79446,agree,0,0,,,79446,overdue_missing,0,Check the provider payout report and bank trace; escalate if not found.
+P00283,GBP,L00283,2026-11-25,2026-11-27,settled,74031,74031,agree,148062,2,2026-11-28,,-74031,possible_duplicate_or_overpayment,0,Compare individual bank entries and provider references; verify before refund.
+P00494,GBP,L00494,2026-11-26,2026-11-28,settled,60170,60170,agree,120340,2,2026-11-28,,-60170,possible_duplicate_or_overpayment,0,Compare individual bank entries and provider references; verify before refund.
+X00001,GBP,,,,,,,,46482,1,2026-12-08,,,unmatched_bank_credit,0,Identify the payer using bank details; do not automatically assign or refund.
+P00713,GBP,L00713,2026-12-04,2026-12-06,settled,40586,40586,agree,81172,2,2026-12-06,,-40586,possible_duplicate_or_overpayment,0,Compare individual bank entries and provider references; verify before refund.
+X00004,GBP,,,,,,,,32383,1,2026-12-08,,,unmatched_bank_credit,0,Identify the payer using bank details; do not automatically assign or refund.
+P00412,GBP,L00412,2026-12-04,2026-12-06,pending,32007,32007,agree,0,0,,,32007,overdue_missing,0,Check the provider payout report and bank trace; escalate if not found.
+X00002,GBP,,,,,,,,30322,1,2026-12-08,,,unmatched_bank_credit,0,Identify the payer using bank details; do not automatically assign or refund.
+P00648,GBP,L00648,2026-11-25,2026-11-27,pending,21976,21976,agree,0,0,,,21976,overdue_missing,0,Check the provider payout report and bank trace; escalate if not found.
+P00168,GBP,L00168,2026-11-27,2026-11-29,settled,19845,19845,agree,39690,2,2026-11-30,,-19845,possible_duplicate_or_overpayment,0,Compare individual bank entries and provider references; verify before refund.
+X00003,GBP,,,,,,,,18296,1,2026-12-09,,,unmatched_bank_credit,0,Identify the payer using bank details; do not automatically assign or refund.
+X00006,GBP,,,,,,,,17244,1,2026-12-09,,,unmatched_bank_credit,0,Identify the payer using bank details; do not automatically assign or refund.
+P00413,GBP,L00413,2026-11-29,2026-12-01,pending,15627,15627,agree,0,0,,,15627,overdue_missing,0,Check the provider payout report and bank trace; escalate if not found.
+P00503,GBP,L00503,2026-11-29,2026-12-01,settled,4742,4742,agree,9484,2,2026-12-01,,-4742,possible_duplicate_or_overpayment,0,Compare individual bank entries and provider references; verify before refund.
+P00015,GBP,L00015,2026-12-05,2026-12-07,settled,71900,71900,agree,69024,1,2026-12-07,,2876,underpaid,0,"Check net settlement, agreed fees and adjustments against expected amount."
+X00005,GBP,,,,,,,,2635,1,2026-12-10,,,unmatched_bank_credit,0,Identify the payer using bank details; do not automatically assign or refund.
+P00626,GBP,L00626,2026-12-04,2026-12-06,settled,17605,17605,agree,20200,1,2026-12-06,,-2595,overpaid,0,Compare recorded amounts and adjustments; confirm before refund.
+P00418,GBP,L00418,2026-12-02,2026-12-04,settled,46755,46755,agree,49342,1,2026-12-04,,-2587,overpaid,0,Compare recorded amounts and adjustments; confirm before refund.
+P00483,GBP,L00483,2026-11-29,2026-12-01,settled,131944,131944,agree,129599,1,2026-12-01,,2345,underpaid,0,"Check net settlement, agreed fees and adjustments against expected amount."
+P00925,GBP,L00925,2026-12-02,2026-12-04,settled,63676,63676,agree,61582,1,2026-12-05,,2094,underpaid,0,"Check net settlement, agreed fees and adjustments against expected amount."
+P00602,GBP,L00602,2026-11-30,2026-12-02,settled,142662,142662,agree,140576,1,2026-12-03,,2086,underpaid,0,"Check net settlement, agreed fees and adjustments against expected amount."
+P00937,GBP,L00937,2026-11-24,2026-11-26,settled,49694,49694,agree,51753,1,2026-11-26,,-2059,overpaid,0,Compare recorded amounts and adjustments; confirm before refund.
+P00296,GBP,L00296,2026-11-27,2026-11-29,settled,169221,169221,agree,170952,1,2026-11-30,,-1731,overpaid,0,Compare recorded amounts and adjustments; confirm before refund.
+P00902,GBP,L00902,2026-11-27,2026-11-29,settled,73900,73900,agree,75257,1,2026-11-30,,-1357,overpaid,0,Compare recorded amounts and adjustments; confirm before refund.
+P00781,GBP,L00781,2026-12-01,2026-12-03,settled,99847,99847,agree,100608,1,2026-12-04,,-761,overpaid,0,Compare recorded amounts and adjustments; confirm before refund.
+P00486,GBP,L00486,2026-11-26,2026-11-28,settled,21073,21073,agree,20474,1,2026-11-28,,599,underpaid,0,"Check net settlement, agreed fees and adjustments against expected amount."
+P00653,GBP,L00653,2026-11-29,2026-12-01,settled,58749,58749,agree,59149,1,2026-12-02,,-400,overpaid,0,Compare recorded amounts and adjustments; confirm before refund.

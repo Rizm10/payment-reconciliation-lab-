@@ -1,0 +1,16 @@
+"""Regression cases found when reviewing the project independently."""
+import sqlite3
+from pathlib import Path
+
+def run(cutoff):
+ c=sqlite3.connect(':memory:')
+ c.executescript('''CREATE TABLE ledger(ledger_id TEXT PRIMARY KEY,created_date TEXT,expected_pence INTEGER,currency TEXT); CREATE TABLE provider(ledger_id TEXT UNIQUE,provider_ref TEXT PRIMARY KEY,settlement_due TEXT,provider_status TEXT,expected_pence INTEGER,currency TEXT); CREATE TABLE bank(bank_row_id TEXT PRIMARY KEY,provider_ref TEXT,booking_date TEXT,actual_pence INTEGER,currency TEXT);''')
+ c.executemany('INSERT INTO ledger VALUES (?,?,?,?)',[('FUTURE','2026-12-13',10000,'GBP'),('NO_DATE','2026-12-01',10000,'GBP'),('NO_AMOUNT','2026-12-01',None,'GBP'),('NO_CREATED',None,10000,'GBP'),('BAD_BANK','2026-12-01',10000,'GBP'),('BAD_BOOKING','2026-12-01',10000,'GBP'),('INVALID_DATE','2026-12-01',10000,'GBP')])
+ c.executemany('INSERT INTO provider VALUES (?,?,?,?,?,?)',[('FUTURE','FUTURE','2026-12-15','pending',10000,'GBP'),('NO_DATE','NO_DATE',None,'pending',10000,'GBP'),('NO_AMOUNT','NO_AMOUNT','2026-12-05','pending',None,'GBP'),('NO_CREATED','NO_CREATED','2026-12-05','pending',10000,'GBP'),('BAD_BANK','BAD_BANK','2026-12-05','pending',10000,'GBP'),('BAD_BOOKING','BAD_BOOKING','2026-12-05','pending',10000,'GBP'),('INVALID_DATE','INVALID_DATE','2026-02-30','pending',10000,'GBP')])
+ c.executemany('INSERT INTO bank VALUES (?,?,?,?,?)',[('A','BAD_BANK','2026-12-05',None,'GBP'),('B','BAD_BOOKING',None,10000,'GBP'),('C','UNMATCHED','2026-12-05',5000,'GBP')])
+ for v,p in [('bank_agg','01_bank_aggregate.sql'),('expected','02_expected_reconcile.sql'),('comparison','03_bank_compare.sql'),('classified','04_classify.sql')]: c.execute('CREATE VIEW '+v+' AS '+Path('sql/'+p).read_text().replace("'2026-12-10'",repr(cutoff)).strip().rstrip(';'))
+ return c.execute('SELECT provider_ref,source_bank_row_id,classification,upstream_check,next_action,bank_count FROM classified').fetchall()
+a=run('2026-12-10'); b=run('2026-12-16'); result={(r[0],r[1]):r[2] for r in a}
+checks=[('future payment excluded at early cutoff',('FUTURE',None) not in result),('future payment becomes visible after creation',any(x[:3]==('FUTURE',None,'overdue_missing') for x in b)),('missing due date identified as upstream data issue',result['NO_DATE',None]=='upstream_exception'),('missing expected amount identified as upstream data issue',result['NO_AMOUNT',None]=='upstream_exception'),('missing creation date identified as upstream data issue',result['NO_CREATED',None]=='upstream_exception'),('impossible date identified as upstream data issue',result['INVALID_DATE',None]=='upstream_exception'),('invalid bank amount preserved and matched reference held',result['BAD_BANK','A']=='bank_data_exception' and result['BAD_BANK',None]=='bank_data_exception'),('invalid booking date preserved and matched reference held',result['BAD_BOOKING','B']=='bank_data_exception' and result['BAD_BOOKING',None]=='bank_data_exception'),('all raw bank rows are represented exactly once',sum(r[-1] for r in a)==3),('every row has an investigation action',all(r[4] for r in a))]
+for title,ok in checks: assert ok,title; print('PASS:',title)
+print(f'{len(checks)}/{len(checks)} audit regression checks passed')

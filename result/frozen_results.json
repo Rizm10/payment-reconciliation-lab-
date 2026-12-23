@@ -54,5 +54,6 @@
   "benchmark_total": 1006,
   "timing_edge_tests_passed": 10,
   "data_integrity_classifications_passed": 9,
-  "scope_note": "Synthetic deliberately generated benchmark and independent boundary fixtures only; no verified losses or inference of real-world accuracy."
+  "scope_note": "Synthetic deliberately generated benchmark and independent boundary fixtures only; no verified losses or inference of real-world accuracy.",
+  "audit_regression_checks_passed": 10
 }
