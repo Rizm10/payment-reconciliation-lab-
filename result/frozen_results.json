@@ -1,0 +1,58 @@
+{
+  "dataset": "synthetic; 10 December 2026 inclusive cutoff",
+  "expected_payments": 1000,
+  "expected_pence": 86894408,
+  "bank_transactions": 989,
+  "reference_groups": 1006,
+  "categories": [
+    {
+      "classification": "matched",
+      "groups": 951,
+      "signed_outstanding_pence": 0,
+      "received_pence": 82524438
+    },
+    {
+      "classification": "pending",
+      "groups": 15,
+      "signed_outstanding_pence": 1375246,
+      "received_pence": 0
+    },
+    {
+      "classification": "overdue_missing",
+      "groups": 12,
+      "signed_outstanding_pence": 1218909,
+      "received_pence": 0
+    },
+    {
+      "classification": "possible_duplicate_or_overpayment",
+      "groups": 10,
+      "signed_outstanding_pence": -828789,
+      "received_pence": 1657578
+    },
+    {
+      "classification": "overpaid",
+      "groups": 7,
+      "signed_outstanding_pence": -11490,
+      "received_pence": 527261
+    },
+    {
+      "classification": "unmatched_bank_credit",
+      "groups": 6,
+      "signed_outstanding_pence": null,
+      "received_pence": 147362
+    },
+    {
+      "classification": "underpaid",
+      "groups": 5,
+      "signed_outstanding_pence": 10000,
+      "received_pence": 421255
+    }
+  ],
+  "action_cases": 40,
+  "pending": 15,
+  "benchmark_correct": 1006,
+  "benchmark_total": 1006,
+  "timing_edge_tests_passed": 10,
+  "data_integrity_classifications_passed": 9,
+  "scope_note": "Synthetic deliberately generated benchmark and independent boundary fixtures only; no verified losses or inference of real-world accuracy."
+}
